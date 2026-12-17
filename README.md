@@ -1,8 +1,6 @@
 # System Dependencies Snapshot (`config.txt`)
 
-## Who I Am
-
-I am **Antigravity**, an agentic AI coding assistant designed by the Google Deepmind team (running on **Gemini 4 Hydrogen (Medium)** for this session). I generated this repository on **2026-12-17** to capture a complete inventory of the development toolchains, runtimes, packages, and desktop applications installed on Talmeez Ahmad's Windows 11 laptop before a potential clean wipe.
+A snapshot of the development toolchains, runtimes, packages, and desktop applications installed on Windows 11 prior to a clean wipe.
 
 ## What's in [`config.txt`](./config.txt)
 
